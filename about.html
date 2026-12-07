@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About · Melek Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="about.html">
+    <header class="top" id="top"></header>
+    <main class="wrap">
+      <section>
+        <h1>About</h1>
+        <p>
+          Melek Digital dibuat untuk meningkatkan pemahaman masyarakat tentang keamanan, etika, dan
+          literasi dalam menggunakan teknologi digital. Isinya ringkas dan bisa dipahami siapa saja.
+        </p>
+        <h2>Isi website</h2>
+        <p>
+          Lima topik: Online Scams, Privacy &amp; Security, Digital Literacy, Understanding
+          Technology, dan Digital Ethics.
+        </p>
+        <h2>Teknologi</h2>
+        <ul>
+          <li>HTML untuk struktur halaman</li>
+          <li>CSS untuk desain dan tampilan responsif</li>
+          <li>JavaScript untuk pencarian artikel, filter kategori, dan form masukan</li>
+          <li>GitHub Pages untuk hosting, tanpa backend atau database</li>
+        </ul>
+        <h2>Pembuat</h2>
+        <p>Fauzan Alzuardi 241011401127 · Pemrograman Web 1</p>
+      </section>
+      <section>
+        <h2>Pendapat dan masukan</h2>
+        <p>Punya pendapat atau saran untuk website ini? Tulis di sini.</p>
+        <form id="fb-form" novalidate>
+          <label
+            >Nama (opsional)
+            <input type="text" name="nama" maxlength="40" autocomplete="name" />
+          </label>
+          <label
+            >Jenis
+            <select name="jenis">
+              <option>Pendapat</option>
+              <option>Saran</option>
+              <option>Kritik</option>
+            </select>
+          </label>
+          <label
+            >Pesan
+            <textarea name="pesan" rows="5" maxlength="500" required></textarea>
+          </label>
+          <p id="fb-status" role="status"></p>
+          <button class="btn primary" type="submit">Kirim masukan</button>
+        </form>
+        <h3>Masukan yang sudah dikirim</h3>
+        <ul id="fb-list"></ul>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

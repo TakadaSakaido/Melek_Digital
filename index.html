@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home · Melek Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="index.html">
+    <header class="top" id="top"></header>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Aman, beretika, dan paham teknologi digital.</h1>
+          <p>
+            Panduan singkat untuk semua orang: kenali penipuan, jaga data pribadi, pilah informasi,
+            dan bersikap baik di internet.
+          </p>
+          <a class="btn primary" href="learn.html">Mulai belajar</a>
+        </div>
+        <div class="sms">
+          <small>Pesan masuk dari "Bank Nusa"</small>
+          <p>
+            Akun Anda
+            <button
+              class="flag"
+              data-why="Bikin panik. Penipu ingin kamu bertindak sebelum sempat berpikir."
+            >
+              diblokir!
+            </button>
+            Verifikasi dalam
+            <button
+              class="flag"
+              data-why="Batas waktu palsu. Bank asli tidak menekan kamu seperti ini."
+            >
+              1 jam
+            </button>
+            di
+            <button
+              class="flag"
+              data-why="Domain bukan milik bank resmi. Selalu buka aplikasi atau situs resminya langsung."
+            >
+              nusa-verifikasi.top
+            </button>
+            atau saldo hangus.
+          </p>
+          <div id="why" aria-live="polite">
+            Ketuk bagian bergaris untuk melihat tanda bahayanya.
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>5 topik utama</h2>
+        <div class="grid" id="cats"></div>
+      </section>
+      <section>
+        <h2>Artikel pilihan</h2>
+        <div class="grid" id="feat"></div>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
