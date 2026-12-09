@@ -280,6 +280,59 @@ input[type="search"]:focus {
   color: #0a0e17;
   font-weight: 700;
 }
+/* ===== Quiz ===== */
+.q-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 22px;
+  max-width: 720px;
+}
+.progress {
+  font: 0.8rem var(--mono);
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+}
+.opts {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+.opt {
+  text-align: left;
+}
+.opt:disabled {
+  pointer-events: none;
+  color: var(--ink);
+}
+.opt.ok {
+  border-color: #51cf66;
+  background: rgba(81, 207, 102, 0.15);
+}
+.opt.no {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.15);
+}
+.reason {
+  margin: 10px 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border-left: 4px solid;
+  background: var(--bg);
+}
+.reason strong {
+  display: block;
+  margin-bottom: 2px;
+}
+.reason.ok {
+  border-color: #51cf66;
+}
+.reason.no {
+  border-color: #ff6b6b;
+}
+
 /* ===== Form masukan ===== */
 form {
   display: grid;
